@@ -14,7 +14,7 @@ public class Conexion {
         Connection conexion = null;
 
         try {
-            // Cargar el driver de MySQL ya que me causo errores en el pc del sena 
+            // Cargar el driver de MySQL ya que me causo errores en el pc del senaaaaa
             Class.forName("com.mysql.cj.jdbc.Driver");
 
             // Establecer la conexión
